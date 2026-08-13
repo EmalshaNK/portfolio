@@ -1,34 +1,62 @@
-// Mobile Menu
+// =========================================================
+// PREMIUM PORTFOLIO JAVASCRIPT
+// =========================================================
 
-const menuIcon = document.querySelector(".menu-icon");
-const navLinks = document.querySelector(".nav-links");
-
-menuIcon.addEventListener("click", () => {
-    navLinks.classList.toggle("active");
-});
-
-
-// Close menu after clicking a link
-
-document.querySelectorAll(".nav-links a").forEach(link => {
-
-    link.addEventListener("click", () => {
-        navLinks.classList.remove("active");
-    });
-
-});
-
-
-// Contact Form
+// CONTACT FORM
 
 const contactForm = document.getElementById("contactForm");
 
-contactForm.addEventListener("submit", function(event) {
+if (contactForm) {
 
-    event.preventDefault();
+    contactForm.addEventListener("submit", function (event) {
 
-    alert("Thank you for your message!");
+        event.preventDefault();
 
-    contactForm.reset();
+        alert("Thank you for your message!");
+
+        contactForm.reset();
+
+    });
+
+}
+
+/* =========================================================
+   PREMIUM INTRO LOADER
+   ========================================================= */
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const introLoader = document.getElementById("introLoader");
+    const enterButton = document.getElementById("enterPortfolio");
+
+    if (!introLoader || !enterButton) {
+        return;
+    }
+
+    // Stop scrolling while intro is visible
+    document.body.style.overflow = "hidden";
+
+    enterButton.addEventListener("click", function () {
+
+        // Prevent multiple clicks
+        enterButton.disabled = true;
+
+        // Start cinematic exit
+        introLoader.classList.add("intro-hidden");
+
+        // Enable portfolio scrolling
+        document.body.style.overflow = "";
+
+        // Remove intro after animation
+        setTimeout(function () {
+
+            introLoader.style.display = "none";
+
+            // Start portfolio animation
+            document.body.classList.add("portfolio-ready");
+
+        }, 1000);
+
+    });
 
 });
