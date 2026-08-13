@@ -7,555 +7,882 @@
 
     <title>Emalsha Navanjana | IT Portfolio</title>
 
-    <link rel="stylesheet" href="style.css">
+    <!-- Bootstrap -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet">
 
-    <link rel="stylesheet"
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
         href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
+    <!-- ================= INTRO LOADER ================= -->
 
-    <!-- Navigation -->
-    <header>
-        <nav class="navbar">
+    <div id="introLoader">
 
+        <div class="intro-content">
 
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#education">Education</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-
-            <div class="menu-icon">
-                <i class="fas fa-bars"></i>
+            <div class="intro-logo">
+                EMALSHA<span>.</span>
             </div>
 
-        </nav>
-    </header>
+            <div class="intro-line"></div>
 
-
-    <!-- Home Section -->
-    <section id="home" class="hero">
-
-        <div class="hero-content">
-
-            <p class="hello">HELLO, I'M</p>
-
-            <h1>Emalsha <span>Navanjana</span></h1>
-
-            <h2>IT Student & <span>Data Analyst</span></h2>
-
-            <p class="hero-description">
-                Passionate about technology, data analysis and software development.
-                I enjoy creating practical solutions that solve real-world problems.
+            <p class="intro-role">
+                IT STUDENT <span>•</span> DATA ANALYST
             </p>
 
-            <div class="hero-buttons">
-
-                <a href="#projects" class="btn primary-btn">
-                    View My Projects
-                </a>
-
-                <a href="Emalsha_Navanjana_CV.pdf"
-                   class="btn secondary-btn"
-                   download>
-                    <i class="fas fa-download"></i>
-                    Download CV
-                </a>
-
-            </div>
-
-            <div class="social-icons">
-
-                <a href="https://github.com/EmalshaNK" target="_blank">
-                    <i class="fab fa-github"></i>
-                </a>
-
-                <a href="https://www.linkedin.com/in/emalsha-navanjana-7a7996344" target="_blank">
-                    <i class="fab fa-linkedin"></i>
-                </a>
-
-                <a href="mailto:emalshank92@gmail.com">
-                    <i class="fas fa-envelope"></i>
-                </a>
-
-            </div>
+            <button id="enterPortfolio" class="intro-enter">
+             <span>ENTER PORTFOLIO</span>
+                <i class="fas fa-arrow-right"></i>
+            </button>
 
         </div>
 
-        <div class="hero-image">
+        <div class="intro-glow glow-one"></div>
+        <div class="intro-glow glow-two"></div>
 
-            <div class="image-circle">
-                <img src="profile.jpg.jpeg" alt="Emalsha Navanjana">
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- About Section -->
-    <section id="about" class="section">
-
-        <div class="section-title">
-            <p>GET TO KNOW ME</p>
-            <h2>About <span>Me</span></h2>
-        </div>
-
-        <div class="about-content">
-
-            <div class="about-text">
-
-                <h3>Who am I?</h3>
-
-                <p>
-                    I am an IT student with a strong interest in software development,
-                    database management and data analysis. I enjoy learning new
-                    technologies and applying my knowledge to develop practical
-                    and user-friendly solutions.
-                </p>
-
-                <p>
-                    My goal is to build a successful career in the IT industry,
-                    particularly in the field of Data Analysis, while continuously
-                    improving my technical and problem-solving skills.
-                </p>
-
-                <a href="#contact" class="btn primary-btn">
-                    Let's Connect
-                </a>
-
-            </div>
-
-            <div class="about-cards">
-
-                <div class="info-card">
-                    <i class="fas fa-code"></i>
-                    <h3>Development</h3>
-                    <p>Building practical software solutions.</p>
-                </div>
-
-                <div class="info-card">
-                    <i class="fas fa-database"></i>
-                    <h3>Database</h3>
-                    <p>Designing and managing databases.</p>
-                </div>
-
-                <div class="info-card">
-                    <i class="fas fa-chart-line"></i>
-                    <h3>Data Analysis</h3>
-                    <p>Exploring data and finding useful insights.</p>
-                </div>
-
-                <div class="info-card">
-                    <i class="fas fa-lightbulb"></i>
-                    <h3>Problem Solving</h3>
-                    <p>Finding effective solutions to problems.</p>
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- Skills Section -->
-    <section id="skills" class="section skills-section">
-
-        <div class="section-title">
-            <p>WHAT I WORK WITH</p>
-            <h2>My <span>Skills</span></h2>
-        </div>
-
-        <div class="skills-container">
-
-            <div class="skill">
-                <div class="skill-info">
-                    <span>C#</span>
-                    <span>80%</span>
-                </div>
-                <div class="progress">
-                    <div class="progress-bar" style="width: 80%;"></div>
-                </div>
-            </div>
-
-            <div class="skill">
-                <div class="skill-info">
-                    <span>MySQL</span>
-                    <span>85%</span>
-                </div>
-                <div class="progress">
-                    <div class="progress-bar" style="width: 85%;"></div>
-                </div>
-            </div>
-
-            <div class="skill">
-                <div class="skill-info">
-                    <span>HTML / CSS</span>
-                    <span>85%</span>
-                </div>
-                <div class="progress">
-                    <div class="progress-bar" style="width: 85%;"></div>
-                </div>
-            </div>
-
-            <div class="skill">
-                <div class="skill-info">
-                    <span>JavaScript</span>
-                    <span>70%</span>
-                </div>
-                <div class="progress">
-                    <div class="progress-bar" style="width: 70%;"></div>
-                </div>
-            </div>
-
-            <div class="skill">
-                <div class="skill-info">
-                    <span>Data Analysis</span>
-                    <span>75%</span>
-                </div>
-                <div class="progress">
-                    <div class="progress-bar" style="width: 75%;"></div>
-                </div>
-            </div>
-
-            <div class="skill">
-                <div class="skill-info">
-                    <span>Python</span>
-                    <span>65%</span>
-                </div>
-                <div class="progress">
-                    <div class="progress-bar" style="width: 65%;"></div>
-                </div>
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- Projects Section -->
-    <section id="projects" class="section">
-
-        <div class="section-title">
-            <p>MY RECENT WORK</p>
-            <h2>My <span>Projects</span></h2>
-        </div>
-
-        <div class="projects-container">
-
-            <!-- Project 01 -->
-            <div class="project-card">
-
-                <div class="project-image">
-                    <i class="fas fa-book-open"></i>
-                </div>
-
-                <div class="project-content">
-
-                    <span class="project-number">
-                        PROJECT 01
-                    </span>
-
-                    <h3>Library Management System</h3>
-
-                    <p>
-                        A desktop application developed using C# and .NET Framework
-                        to automate core library operations including book inventory,
-                        member registration and borrowing/returning transactions.
-                    </p>
-
-                    <div class="technology-tags">
-                        <span>C#</span>
-                        <span>.NET Framework</span>
-                        <span>MySQL</span>
-                    </div>
-
-                    <div class="project-role">
-                        <strong>My Role:</strong> Full Project
-                    </div>
-
-                    <div class="project-buttons">
-
-                        <a href="https://github.com/EmalshaNK/LibrarySystem"
-                            class="project-btn"
-                            target="_blank">
-                            <i class="fab fa-github"></i>
-                            GitHub
-                        </a>
-
-
-                    </div>
-
-                </div>
-
-            </div>
-            <!-- Project 02 -->
-<div class="project-card">
-
-    <div class="project-image">
-        <i class="fas fa-user-graduate"></i>
     </div>
 
-    <div class="project-content">
+    <!-- ================= NAVBAR ================= -->
 
-        <span class="project-number">
-            PROJECT 02
-        </span>
+    <nav class="navbar navbar-expand-lg fixed-top premium-nav">
+        <div class="container">
 
-        <h3>Student Registration System</h3>
-
-        <p>
-            A desktop application developed using C# and the .NET Framework,
-            with MySQL as the backend database. The system allows administrators
-            to register, view, update, and delete student records using standard
-            CRUD operations. The application uses Windows Forms for the user
-            interface and MySQL Connector/NET for database connectivity.
-            It securely manages student information including name, address,
-            contact number, course, and batch details.
-        </p>
-
-        <div class="technology-tags">
-            <span>C#</span>
-            <span>.NET Framework</span>
-            <span>MySQL</span>
-            <span>WinForms</span>
-        </div>
-
-        <div class="project-role">
-            <strong>My Role:</strong> Full Project
-        </div>
-
-        <div class="project-buttons">
-
-            <a href="https://github.com/EmalshaNK/StudentLogin"
-               class="project-btn"
-               target="_blank">
-               <i class="fab fa-github"></i>
-               GitHub
+            <a class="navbar-brand premium-brand" href="#home">
+                EMALSHA<span>.</span>
             </a>
 
+            <button
+                class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#mainNav"
+                aria-controls="mainNav"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNav">
+
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#skills">Skills</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projects">Projects</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#education">Education</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link nav-contact" href="#contact">
+                            Contact
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
 
         </div>
-
-    </div>
-
-</div>
-
-        </div>
-
-    </section>
+    </nav>
 
 
-    <!-- Education Section -->
-    <section id="education" class="section education-section">
+    <!-- ================= HERO ================= -->
 
-        <div class="section-title">
-            <p>MY ACADEMIC JOURNEY</p>
-            <h2>Education</h2>
-        </div>
+    <main>
 
-        <div class="timeline">
+        <section id="home" class="hero-section">
 
-            <div class="timeline-item">
+            <div class="container">
 
-                <div class="timeline-icon">
-                    <i class="fas fa-graduation-cap"></i>
-                </div>
+                <div class="row align-items-center min-vh-100 g-5">
 
-                <div class="timeline-content">
+                    <div class="col-lg-7 order-2 order-lg-1">
 
-                    <span>Current</span>
+                        <div class="hero-content">
 
-                    <h3>Higher National Diploma in Computing</h3>
+                            <div class="hero-label">
+                                <span></span>
+                            HELLO, I'M
+                            </div>
 
-                    <p>
-                        Currently developing knowledge and practical skills in
-                        software development, databases, networking and data analysis.
-                    </p>
+                            <h1>
+                                Emalsha
+                                <span>Navanjana</span>
+                            </h1>
+
+                            <h2>
+                                IT Student
+                                <strong>&</strong>
+                                Data Analyst
+                            </h2>
+
+                            <p class="hero-text">
+                                Passionate about technology, data analysis and
+                                software development. I enjoy creating practical
+                                solutions that solve real-world problems.
+                            </p>
+
+                            <div class="hero-actions">
+
+                                <a href="#projects" class="premium-btn primary-btn">
+                                    Explore Projects
+                                    <i class="fas fa-arrow-right"></i>
+                                </a>
+
+                                <a href="Emalsha_Navanjana_CV.pdf"
+                                   class="premium-btn outline-btn"
+                                   download>
+                                    Download CV
+                                    <i class="fas fa-download"></i>
+                                </a>
+
+                            </div>
+
+                            <div class="hero-socials">
+
+                                <a href="https://github.com/EmalshaNK"
+                                   target="_blank"
+                                   aria-label="GitHub">
+                                    <i class="fab fa-github"></i>
+                                </a>
+
+                                <a href="https://www.linkedin.com/in/emalsha-navanjana-7a7996344"
+                                   target="_blank"
+                                   aria-label="LinkedIn">
+                                    <i class="fab fa-linkedin-in"></i>
+                                </a>
+
+                                <a href="mailto:emalshank92@gmail.com"
+                                   aria-label="Email">
+                                    <i class="fas fa-envelope"></i>
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="col-lg-5 order-1 order-lg-2">
+
+                        <div class="hero-visual">
+
+                            <div class="visual-frame">
+
+                                <div class="visual-corner corner-one"></div>
+                                <div class="visual-corner corner-two"></div>
+
+                                <img src="profile.jpg.jpeg"
+                                     alt="Emalsha Navanjana">
+
+                                <div class="visual-tag">
+                                    <span>IT</span>
+                                    <small>STUDENT</small>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
 
                 </div>
 
             </div>
 
-            <div class="timeline-item">
-
-                <div class="timeline-icon">
-                <i class="fab fa-python"></i>
-            </div>
-
-            <div class="timeline-content">
-
-                <span>Completed - June 2026</span>
-
-                <h3>Python for Beginners</h3>
-
-                <h4>University of Moratuwa</h4>
-
-                <p>
-                    Completed the “Python for Beginners” course conducted by the
-                    University of Moratuwa, gaining foundational knowledge in Python
-                    programming including data types, control structures, functions,
-                    and basic problem-solving techniques.
-                </p>
-
-                <a href="Python For Beginers.png"
-                    class="certificate-btn"
-                    target="_blank">
-                    <i class="fas fa-certificate"></i>
-                    View Certificate
-                </a>
-
-            </div>
-
-        </div>
+        </section>
 
 
-            <div class="timeline-item">
+        <!-- ================= ABOUT ================= -->
 
-                <div class="timeline-icon">
-                    <i class="fas fa-certificate"></i>
-                </div>
+        <section id="about" class="section-space">
 
-                <div class="timeline-content">
+            <div class="container">
 
-                    <span>Completed</span>
+                <div class="section-heading">
 
-                    <h3>Pearson Level 3 Diploma in Information Technology</h3>
+                    <span>01 / ABOUT</span>
 
-                    <p>
-                        Developed foundational knowledge in information technology,
-                        software development and computing concepts.
-                    </p>
+                    <h2>
+                        A little about
+                        <strong>me.</strong>
+                    </h2>
 
                 </div>
 
+
+                <div class="row g-5 align-items-center">
+
+                    <div class="col-lg-7">
+
+                        <div class="about-copy">
+
+                            <p class="lead-text">
+                                I am an IT student with a strong interest in
+                                software development, database management and
+                                data analysis.
+                            </p>
+
+                            <p>
+                                I enjoy learning new technologies and applying
+                                my knowledge to develop practical and
+                                user-friendly solutions. Through academic
+                                projects and personal development, I continue
+                                to improve my technical and problem-solving
+                                abilities.
+                            </p>
+
+                            <p>
+                                My goal is to build a successful career in the
+                                IT industry, particularly in the field of Data
+                                Analysis, while continuously developing my
+                                technical knowledge and professional skills.
+                            </p>
+
+                            <a href="#contact" class="text-link">
+                                Let's connect
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="col-lg-5">
+
+                        <div class="about-highlight">
+
+                            <div class="highlight-item">
+                                <i class="fas fa-code"></i>
+                                <div>
+                                    <strong>Development</strong>
+                                    <span>Practical software solutions</span>
+                                </div>
+                            </div>
+
+                            <div class="highlight-item">
+                                <i class="fas fa-database"></i>
+                                <div>
+                                    <strong>Database</strong>
+                                    <span>Database design & management</span>
+                                </div>
+                            </div>
+
+                            <div class="highlight-item">
+                                <i class="fas fa-chart-line"></i>
+                                <div>
+                                    <strong>Data Analysis</strong>
+                                    <span>Finding insights from data</span>
+                                </div>
+                            </div>
+
+                            <div class="highlight-item">
+                                <i class="fas fa-lightbulb"></i>
+                                <div>
+                                    <strong>Problem Solving</strong>
+                                    <span>Practical & effective solutions</span>
+                                </div>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
             </div>
 
-        </div>
-
-    </section>
+        </section>
 
 
-    <!-- Contact Section -->
-    <section id="contact" class="section contact-section">
+        <!-- ================= SKILLS ================= -->
 
-        <div class="section-title">
+        <section id="skills" class="section-space dark-section">
 
-            <p>GET IN TOUCH</p>
+            <div class="container">
 
-            <h2>Contact <span>Me</span></h2>
+                <div class="section-heading">
 
-        </div>
+                    <span>02 / SKILLS</span>
 
-        <div class="contact-container">
+                    <h2>
+                        Technologies I
+                        <strong>work with.</strong>
+                    </h2>
 
-            <div class="contact-info">
+                </div>
 
-                <h3>Let's work together</h3>
 
-                <p>
-                    I'm always interested in learning, collaborating and working
-                    on interesting technology projects.
-                </p>
+                <div class="row g-3">
 
-            <div class="contact-item">
-                    <i class="fab fa-github"></i>
+                    <div class="col-6 col-md-4 col-lg-3">
+                        <div class="skill-box">
+                            <i class="fas fa-code"></i>
+                            <span>C#</span>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-4 col-lg-3">
+                        <div class="skill-box">
+                            <i class="fas fa-database"></i>
+                            <span>MySQL</span>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-4 col-lg-3">
+                        <div class="skill-box">
+                            <i class="fab fa-html5"></i>
+                            <span>HTML / CSS</span>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-4 col-lg-3">
+                        <div class="skill-box">
+                            <i class="fab fa-js"></i>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-4 col-lg-3">
+                        <div class="skill-box">
+                            <i class="fas fa-chart-column"></i>
+                            <span>Data Analysis</span>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-4 col-lg-3">
+                        <div class="skill-box">
+                            <i class="fab fa-python"></i>
+                            <span>Python</span>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-4 col-lg-3">
+                        <div class="skill-box">
+                            <i class="fas fa-desktop"></i>
+                            <span>.NET Framework</span>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-4 col-lg-3">
+                        <div class="skill-box">
+                            <i class="fas fa-window-maximize"></i>
+                            <span>WinForms</span>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= PROJECTS ================= -->
+
+        <section id="projects" class="section-space">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <span>03 / PROJECTS</span>
+
+                    <h2>
+                        Selected
+                        <strong>work.</strong>
+                    </h2>
+
+                </div>
+
+
+                <div class="row g-4">
+
+
+                    <!-- PROJECT 01 -->
+
+                    <div class="col-lg-6">
+
+                        <article class="project-card">
+
+                            <div class="project-top">
+
+                                <span class="project-index">
+                                    01
+                                </span>
+
+                                <i class="fas fa-arrow-up-right-from-square"></i>
+
+                            </div>
+
+                            <div class="project-icon">
+                                <i class="fas fa-book-open"></i>
+                            </div>
+
+                            <span class="project-label">
+                                DESKTOP APPLICATION
+                            </span>
+
+                            <h3>
+                                Library Management System
+                            </h3>
+
+                            <p>
+                                A desktop application developed using C#
+                                and .NET Framework to automate core library
+                                operations including book inventory,
+                                member registration and borrowing/returning
+                                transactions.
+                            </p>
+
+                            <div class="project-tags">
+
+                                <span>C#</span>
+                                <span>.NET Framework</span>
+                                <span>MySQL</span>
+
+                            </div>
+
+                            <div class="project-footer">
+
+                                <span>
+                                    <strong>Role:</strong>
+                                    Full Project
+                                </span>
+
+                                <a href="https://github.com/EmalshaNK/LibrarySystem"
+                                   target="_blank">
+                                    View on GitHub
+                                    <i class="fab fa-github"></i>
+                                </a>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+
+                    <!-- PROJECT 02 -->
+
+                    <div class="col-lg-6">
+
+                        <article class="project-card">
+
+                            <div class="project-top">
+
+                                <span class="project-index">
+                                    02
+                                </span>
+
+                                <i class="fas fa-arrow-up-right-from-square"></i>
+
+                            </div>
+
+                            <div class="project-icon">
+                                <i class="fas fa-user-graduate"></i>
+                            </div>
+
+                            <span class="project-label">
+                                CRUD DESKTOP APPLICATION
+                            </span>
+
+                            <h3>
+                                Student Registration System
+                            </h3>
+
+                            <p>
+                                A desktop application developed using C#
+                                and .NET Framework with MySQL as the backend.
+                                It allows administrators to register, view,
+                                update and delete student records through
+                                Windows Forms.
+                            </p>
+
+                            <div class="project-tags">
+
+                                <span>C#</span>
+                                <span>.NET Framework</span>
+                                <span>MySQL</span>
+                                <span>WinForms</span>
+
+                            </div>
+
+                            <div class="project-footer">
+
+                                <span>
+                                    <strong>Role:</strong>
+                                    Full Project
+                                </span>
+
+                                <a href="https://github.com/EmalshaNK/StudentLogin"
+                                   target="_blank">
+                                    View on GitHub
+                                    <i class="fab fa-github"></i>
+                                </a>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= EDUCATION ================= -->
+
+        <section id="education" class="section-space dark-section">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <span>04 / EDUCATION</span>
+
+                    <h2>
+                        My academic
+                        <strong>journey.</strong>
+                    </h2>
+
+                </div>
+
+
+                <div class="education-list">
+
+
+                    <!-- HND -->
+
+                    <div class="education-item">
+
+                        <div class="education-year">
+                            CURRENT
+                        </div>
+
+                        <div class="education-marker">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+
+                        <div class="education-content">
+
+                            <h3>
+                                Higher National Diploma in Computing
+                            </h3>
+
+                            <p>
+                                Currently developing knowledge and practical
+                                skills in software development, databases,
+                                networking and data analysis.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- PYTHON -->
+
+                    <div class="education-item">
+
+                        <div class="education-year">
+                            JUNE 2026
+                        </div>
+
+                        <div class="education-marker">
+                            <i class="fab fa-python"></i>
+                        </div>
+
+                        <div class="education-content">
+
+                            <h3>
+                                Python for Beginners
+                            </h3>
+
+                            <h4>
+                                University of Moratuwa
+                            </h4>
+
+                            <p>
+                                Completed the “Python for Beginners” course
+                                conducted by the University of Moratuwa,
+                                gaining foundational knowledge in Python
+                                programming including data types, control
+                                structures, functions and basic
+                                problem-solving techniques.
+                            </p>
+
+                            <a href="Python For Beginers.png"
+                               class="certificate-link"
+                               target="_blank">
+
+                                <i class="fas fa-certificate"></i>
+                                View Certificate
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- DIIT -->
+
+                    <div class="education-item">
+
+                        <div class="education-year">
+                            COMPLETED
+                        </div>
+
+                        <div class="education-marker">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+
+                        <div class="education-content">
+
+                            <h3>
+                                Pearson Level 3 Diploma in Information Technology
+                            </h3>
+
+                            <p>
+                                Developed foundational knowledge in information
+                                technology, software development and computing
+                                concepts.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CONTACT ================= -->
+
+        <section id="contact" class="section-space">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <span>05 / CONTACT</span>
+
+                    <h2>
+                        Let's start a
+                        <strong>conversation.</strong>
+                    </h2>
+
+                </div>
+
+
+                <div class="row g-5">
+
+                    <div class="col-lg-5">
+
+                        <div class="contact-intro">
+
+                            <p>
+                                I'm always interested in learning,
+                                collaborating and working on interesting
+                                technology projects.
+                            </p>
+
+                            <div class="contact-detail">
+
+                                <i class="fab fa-github"></i>
+
+                                <div>
+                                    <small>GITHUB</small>
+                                    <a href="https://github.com/EmalshaNK"
+                                       target="_blank">
+                                        github.com/EmalshaNK
+                                    </a>
+                                </div>
+
+                            </div>
+
+
+                            <div class="contact-detail">
+
+                                <i class="fab fa-linkedin-in"></i>
+
+                                <div>
+                                    <small>LINKEDIN</small>
+                                    <a href="https://www.linkedin.com/in/emalsha-navanjana-7a7996344"
+                                       target="_blank">
+                                        LinkedIn Profile
+                                    </a>
+                                </div>
+
+                            </div>
+
+
+                            <div class="contact-detail">
+
+                                <i class="fas fa-envelope"></i>
+
+                                <div>
+                                    <small>EMAIL</small>
+                                    <a href="mailto:emalshank92@gmail.com">
+                                        emalshank92@gmail.com
+                                    </a>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="col-lg-7">
+
+                        <form class="contact-form" id="contactForm">
+
+                            <div class="row g-3">
+
+                                <div class="col-md-6">
+                                    <input
+                                        type="text"
+                                        class="form-control"
+                                        placeholder="Your Name"
+                                        required>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <input
+                                        type="email"
+                                        class="form-control"
+                                        placeholder="Your Email"
+                                        required>
+                                </div>
+
+                                <div class="col-12">
+                                    <input
+                                        type="text"
+                                        class="form-control"
+                                        placeholder="Subject"
+                                        required>
+                                </div>
+
+                                <div class="col-12">
+
+                                    <textarea
+                                        class="form-control"
+                                        rows="6"
+                                        placeholder="Your Message"
+                                        required></textarea>
+
+                                </div>
+
+                                <div class="col-12">
+
+                                    <button
+                                        type="submit"
+                                        class="premium-btn primary-btn">
+
+                                        Send Message
+                                        <i class="fas fa-paper-plane"></i>
+
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="site-footer">
+
+        <div class="container">
+
+            <div class="footer-content">
 
                 <div>
-                    <h4>GitHub</h4>
-                    <p>
-                        <a href="https://github.com/EmalshaNK" target="_blank">
-                            github.com/EmalshaNK
-                        </a>
-                    </p>
-                </div>
-            </div>
-
-
-                <div class="contact-item">
-
-                    <i class="fab fa-linkedin"></i>
-
-                    <div>
-                        <h4>LinkedIn</h4>
-                        <p>
-                            <a href="https://www.linkedin.com/in/emalsha-navanjana-7a7996344" target="_blank">
-                                linkedin.com/in/emalsha-navanjana-7a7996344
-                            </a>
-                        </p>
-                    </div>
-
+                    <strong>EMALSHA.</strong>
+                    <span>IT Student & Data Analyst</span>
                 </div>
 
+                <div class="footer-socials">
 
-                <div class="contact-item">
+                    <a href="https://github.com/EmalshaNK"
+                       target="_blank">
+                        <i class="fab fa-github"></i>
+                    </a>
 
-                    <i class="fas fa-envelope"></i>
+                    <a href="https://www.linkedin.com/in/emalsha-navanjana-7a7996344"
+                       target="_blank">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
 
-                    <div>
-                        <h4>Email</h4>
-                        <p>
-                            <a href="mailto:emalshank92@gmail.com">
-                                 emalshank92@gmail.com
-                            </a>
-                        </p>
-                    </div>
+                    <a href="mailto:emalshank92@gmail.com">
+                        <i class="fas fa-envelope"></i>
+                    </a>
 
                 </div>
 
             </div>
 
-
-            <form class="contact-form" id="contactForm">
-
-                <input type="text" placeholder="Your Name" required>
-
-                <input type="email" placeholder="Your Email" required>
-
-                <input type="text" placeholder="Subject" required>
-
-                <textarea rows="6"
-                    placeholder="Your Message"
-                    required></textarea>
-
-                <button type="submit" class="btn primary-btn">
-                    Send Message
-                </button>
-
-            </form>
-
-        </div>
-
-    </section>
-
-
-    <!-- Footer -->
-    <footer>
-
-        <p>
-            © 2026 Emalsha Navanjana. All Rights Reserved.
-        </p>
-
-        <div class="footer-social">
-
-            <a href="#">
-                <i class="fab fa-github"></i>
-            </a>
-
-            <a href="#">
-                <i class="fab fa-linkedin"></i>
-            </a>
+            <div class="footer-bottom">
+                © 2026 Emalsha Navanjana. All Rights Reserved.
+            </div>
 
         </div>
 
     </footer>
 
 
+    <!-- Bootstrap JS -->
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+    <!-- Custom JS -->
     <script src="script.js"></script>
 
 </body>
